@@ -2,8 +2,8 @@ import React from 'react'
 
 const Blog = () => {
   return (
-    <div>
-      <h1>Blog</h1>
+    <div className='m-auto'>
+      <h1 className='text-center'>Blog</h1>
     </div>
   )
 }
