@@ -8,11 +8,11 @@ import { usePathname } from "next/navigation";
 const links = [
     { name: "الرئسية", path: "/" },
     { name: "عن الشركه", path: "/pages/about" },
-    { name: "الخدمات", path: "#servieces" },
+    { name: "الخدمات", path: "/pages/servieces" },
     { name: "اعمالنا", path: "/pages/work" },
     { name: "المدونة", path: "/pages/blog" },
-    { name: "اطلب الان", path: "/pages/contact" },
-    { name: "خدمة العملاء", path: "/pages/contact" },
+    { name: "اطلب الان", path: "/pages/orderNow" },
+    { name: "خدمة العملاء", path: "/pages/customerservice" },
 ];
 
 const Header = () => {
@@ -37,7 +37,7 @@ const Header = () => {
                     </div>
                 </div>
             </div>
-            <div className="navigtionbar px-auto flex justify-center items-center shadow-2xl text-black bg-white">
+            <div className="navigtionbar px-auto flex justify-center items-center shadow-2xl text-black bg-white rounded-b-4xl">
                 <div dir="rtl" className="flex w-[70%] justify-center text-[13px]">
                     {links.map(({ name, path }, index) =>
                         <Link href={path} key={index} className={`${path === pathname && 'text-blue-900 border-b-2 border-b-blue-900'} mr-3 capitalize font-medium hover:text-blue-900 transition-all`}>{name}</Link>

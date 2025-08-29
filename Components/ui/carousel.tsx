@@ -187,7 +187,7 @@ function CarouselPrevious({
       className={cn(
         "absolute size-8  rounded-2xl",
         orientation === "horizontal"
-          ? "top-50 left-230 -translate-y-1/2"
+          ? "top-60 left-240 -translate-y-1/2"
           : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
         className
       )}
@@ -217,7 +217,7 @@ function CarouselNext({
       className={cn(
         "absolute size-8 rounded-2xl",
         orientation === "horizontal"
-          ? "top-50 left-240 -translate-y-1/2"
+          ? "top-60 left-250 -translate-y-1/2"
           : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
         className
       )}

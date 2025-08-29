@@ -1,11 +1,14 @@
 import React from 'react'
+import ServicesComponent from '@/Components/services'
 
-const Servieces = () => {
+
+
+const Services = () => {
   return (
     <div>
-      <h1>Servieces</h1>
+      <ServicesComponent/>
     </div>
   )
 }
 
-export default Servieces
+export default Services
